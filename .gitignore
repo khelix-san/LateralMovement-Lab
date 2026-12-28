@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dischi, immagini e VM
+*.utm/
+*.utm
+*.qcow2
+*.vdi
+*.vmdk
+*.vhdx
+*.ova
+*.ovf
+*.img
+*.iso
+
+# Archivi
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tar.xz
+
+# Chiavi e segreti reali (le credenziali finte del lab sono versionate)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ecdsa*
+id_ed25519*
+known_hosts
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporanei
+*.tmp
+*.bak
+tmp/
+
+# I file .log e .pcap non sono esclusi: possono servire in evidence/
